@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+title: "Autoencoders, Explained"
+message: "If you use these materials, please cite them using the metadata below."
+type: software
+authors:
+  - family-names: Hentabli
+    given-names: Hamza
+    orcid: "https://orcid.org/0000-0002-9530-2815"
+repository-code: "https://github.com/hentablihamza/autoencoders-explained"
+url: "https://github.com/hentablihamza/autoencoders-explained"
+abstract: >
+  A short, figure-rich walkthrough of autoencoders: the encoder–bottleneck–
+  decoder idea, denoising of signals and images, inpainting, a tiny U-Net,
+  latent-space visualisation and clustering, anomaly detection, variational
+  generation, a few classical variants, and the same ideas applied to a
+  small set of drug molecules with RDKit fingerprints and a character-level
+  SMILES VAE.
+keywords:
+  - autoencoder
+  - denoising
+  - inpainting
+  - u-net
+  - variational autoencoder
+  - dimensionality reduction
+  - anomaly detection
+  - pytorch
+  - cheminformatics
+  - rdkit
+  - smiles
+  - tutorial
+date-released: "2026-12-02"
