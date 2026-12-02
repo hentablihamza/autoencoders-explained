@@ -1,0 +1,49 @@
+name,drug_class,smiles
+Hexane,non-drug,CCCCCC
+Octane,non-drug,CCCCCCCC
+Dodecane,non-drug,CCCCCCCCCCCC
+Benzene,non-drug,c1ccccc1
+Toluene,non-drug,Cc1ccccc1
+Naphthalene,non-drug,c1ccc2ccccc2c1
+Anthracene,non-drug,c1ccc2cc3ccccc3cc2c1
+Phenol,non-drug,Oc1ccccc1
+Aniline,non-drug,Nc1ccccc1
+Ethanol,non-drug,CCO
+Acetic acid,non-drug,CC(=O)O
+Acetone,non-drug,CC(C)=O
+Glycerol,non-drug,OCC(O)CO
+Urea,non-drug,NC(N)=O
+Carbon dioxide,non-drug,O=C=O
+Styrene,non-drug,C=Cc1ccccc1
+Eicosane,non-drug,CCCCCCCCCCCCCCCCCCCC
+Adamantane,non-drug,C1C2CC3CC1CC(C2)C3
+Fullerene fragment,non-drug,c1ccc2c(c1)ccc1ccccc12
+Pyrene,non-drug,c1cc2ccc3cccc4ccc(c1)c2c34
+Biphenyl,non-drug,c1ccc(-c2ccccc2)cc1
+Diphenyl ether,non-drug,c1ccc(Oc2ccccc2)cc1
+Glucose,non-drug,OCC1OC(O)C(O)C(O)C1O
+Sucrose,non-drug,OCC1OC(OC2(CO)OC(CO)C(O)C2O)C(O)C(O)C1O
+Citric acid,non-drug,O=C(O)CC(O)(CC(=O)O)C(=O)O
+Tartaric acid,non-drug,O=C(O)C(O)C(O)C(=O)O
+Oxalic acid,non-drug,O=C(O)C(=O)O
+Formaldehyde,non-drug,C=O
+Chloroform,non-drug,ClC(Cl)Cl
+Carbon tetrachloride,non-drug,ClC(Cl)(Cl)Cl
+DMSO,non-drug,CS(C)=O
+DMF,non-drug,CN(C)C=O
+THF,non-drug,C1CCOC1
+Pyridine,non-drug,c1ccncc1
+Thiophene,non-drug,c1ccsc1
+Furan,non-drug,c1ccoc1
+Cyclohexane,non-drug,C1CCCCC1
+Isopropanol,non-drug,CC(C)O
+Methanol,non-drug,CO
+Ammonia,non-drug,N
+Water,non-drug,O
+Hydrogen peroxide,non-drug,OO
+PEG oligomer,non-drug,OCCOCCOCCOCCOCCOCCO
+Polystyrene dimer,non-drug,CCC(CC(C)c1ccccc1)c1ccccc1
+Stearic acid,non-drug,CCCCCCCCCCCCCCCCCC(=O)O
+Palmitic acid,non-drug,CCCCCCCCCCCCCCCC(=O)O
+Oleic acid,non-drug,CCCCCCCCC=CCCCCCCCC(=O)O
+Cholesterol,non-drug,CC(C)CCCC(C)C1CCC2C3CC=C4CC(O)CCC4(C)C3CCC12C
