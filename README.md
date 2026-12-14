@@ -51,7 +51,7 @@ No GPU, no downloads, no API keys. Digits come from scikit-learn’s bundled `lo
 
 ![bottleneck comparison](docs/figures/02_bottleneck_comparison.png)
 
-**4. U-Net vs. a plain autoencoder.** Skip connections let fine detail take a shortcut around the bottleneck — especially useful when a patch of the image is missing.
+**4. U-Net vs. a plain autoencoder.** Skip connections let fine detail take a shortcut around the bottleneck, especially useful when a patch of the image is missing.
 
 | The architectures | Same masks, both models |
 |---|---|
@@ -89,14 +89,14 @@ You need basic Python, NumPy and a little PyTorch. The chemistry notebooks also 
 
 Click a badge to open a notebook in Colab, or browse [`notebooks/`](notebooks).
 
-**Part A — Core ideas**
+**Part A, Core ideas**
 
 | # | Notebook | You will… | Colab |
 |---|----------|-----------|-------|
 | 01 | [What is an autoencoder?](notebooks/01_what_is_an_autoencoder.ipynb) | Name the encoder, bottleneck and decoder, and see why compression forces structure | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/hentablihamza/autoencoders-explained/blob/main/notebooks/01_what_is_an_autoencoder.ipynb) |
 | 02 | [Your first autoencoder](notebooks/02_first_autoencoder.ipynb) | Train a dense autoencoder on digits, compare reconstructions, and vary the bottleneck size | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/hentablihamza/autoencoders-explained/blob/main/notebooks/02_first_autoencoder.ipynb) |
 
-**Part B — The powers**
+**Part B, The powers**
 
 | # | Notebook | You will… | Colab |
 |---|----------|-----------|-------|
@@ -110,7 +110,7 @@ Click a badge to open a notebook in Colab, or browse [`notebooks/`](notebooks).
 | 10 | [Variational autoencoders and generation](notebooks/10_variational_autoencoder.ipynb) | Train a VAE, sample new digits, draw a latent grid, and morph one digit into another | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/hentablihamza/autoencoders-explained/blob/main/notebooks/10_variational_autoencoder.ipynb) |
 | 11 | [Other variants](notebooks/11_other_variants.ipynb) | Try a sparse autoencoder, a contractive penalty, and a frozen encoder as a classifier | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/hentablihamza/autoencoders-explained/blob/main/notebooks/11_other_variants.ipynb) |
 
-**Part C — Molecules**
+**Part C, Molecules**
 
 | # | Notebook | You will… | Colab |
 |---|----------|-----------|-------|
@@ -158,12 +158,12 @@ docs/figures/         conceptual diagrams and the result figures shown in this R
 
 ### Related repositories
 
-- [siamese-networks-explained](https://github.com/hentablihamza/siamese-networks-explained) — Siamese networks for similarity learning, with a small chemistry example
-- [fingerprint-similarity-guide](https://github.com/hentablihamza/fingerprint-similarity-guide) — which molecular fingerprint and similarity metric to use, backed by benchmarks
-- [gnn-for-molecules](https://github.com/hentablihamza/gnn-for-molecules) — graph neural networks for molecules
-- [practical-cheminformatics-course](https://github.com/hentablihamza/practical-cheminformatics-course) — hands-on cheminformatics with RDKit
-- [practical-nlp-course](https://github.com/hentablihamza/practical-nlp-course) — a hands-on course in classical natural language processing
-- [attention-explained](https://github.com/hentablihamza/attention-explained) — the attention mechanism and transformers, step by step
+- [siamese-networks-explained](https://github.com/hentablihamza/siamese-networks-explained), Siamese networks for similarity learning, with a small chemistry example
+- [fingerprint-similarity-guide](https://github.com/hentablihamza/fingerprint-similarity-guide), which molecular fingerprint and similarity metric to use, backed by benchmarks
+- [gnn-for-molecules](https://github.com/hentablihamza/gnn-for-molecules), graph neural networks for molecules
+- [practical-cheminformatics-course](https://github.com/hentablihamza/practical-cheminformatics-course), hands-on cheminformatics with RDKit
+- [practical-nlp-course](https://github.com/hentablihamza/practical-nlp-course), a hands-on course in classical natural language processing
+- [attention-explained](https://github.com/hentablihamza/attention-explained), the attention mechanism and transformers, step by step
 
 ## Citation
 
